@@ -4,9 +4,10 @@ I build AI products and backend systems in Türkiye. I'm the founder of [ILYNT L
 
 [Website](https://bilalabic.com) · [LinkedIn](https://www.linkedin.com/in/bilalabic) · [X](https://x.com/bilalabic) · [Hugging Face](https://huggingface.co/bilalabic)
 
-- 🧪 **ILYNT Labs:** an independent AI studio. We ship our own products, like [Sinyra](https://ilyntlabs.com/products/sinyra), a daily AI briefing in Turkish, and build RAG and custom AI systems for organizations.
+- 🧪 **ILYNT Labs:** an independent AI product and R&D studio. We ship our own products, like [Radar](https://ilyntlabs.com/products/radar), a weekday briefing on new AI products in Turkish, and build RAG and custom AI systems for organizations.
 - 🗂️ **Turkish AI data:** most of my open-source work is tool-calling datasets, a verified catalogue of Turkish datasets and the quality checks behind them.
 - 🥇 **Hackathons:** 1st place at the Kayseri Monad Blitz, 2nd place at Gelecek Üreten Gece.
+- 🔬 **Google Antigravity for research:** accepted into Google's program giving [10,000 scientists](https://ai.google/gemini-for-science) free access to its highest Antigravity usage tier (Nov 2026 – May 2027).
 - ⚙️ **Day to day:** Python and FastAPI, C# and .NET, TypeScript and Next.js.
 - 🤝 **Open to:** collaboration on Turkish NLP, datasets and developer tools.
 
@@ -26,13 +27,14 @@ Team projects built at hackathons, mostly on Monad, Stellar and Sui.
 - **[showup](https://github.com/bilalabic/showup)** · [demo](https://showup-steel.vercel.app) <br>
   Attendance commitment bonds on Stellar: lock a refundable bond and get it back on check-in. Built for the Rise In × Stellar Pro Hackathon Türkiye 2026. <br>
   `Next.js` `Soroban` `Stellar`
+
 ## 📚 Turkish AI data
 
 The area I'm focusing on. These projects are still early and growing.
 
 **Catalogue**
 
-- **[awesome-turkish-datasets](https://github.com/bilalabic/awesome-turkish-datasets)** is a community-driven catalogue of Turkish datasets, 298 so far, with licence, size and access checked per entry. Corrections and additions are welcome. [Browse it](https://bilalabic.github.io/awesome-turkish-datasets/).
+- **[awesome-turkish-datasets](https://github.com/ilynt/awesome-turkish-datasets)** is a community-driven catalogue of Turkish datasets, 440 so far, now maintained under ILYNT Labs, with licence, size and access checked per entry. Corrections and additions are welcome. [Browse it](https://awesome-turkish-datasets.ilyntlabs.com/).
 
 **Tool-calling data (in development)**
 
@@ -40,7 +42,7 @@ The goal is high-quality Turkish training data for models that call tools, with 
 
 - **[toolcall-tr](https://github.com/bilalabic/toolcall-tr)**: every tool call is run by a real implementation and checked, and no tool output is written by an LLM. v0.1 is a small proof of the method with 200 verified examples, 35 tools and 15 providers. The next target is 10,000 to 15,000 examples.
 - **[toolcall-tr-pipeline](https://github.com/bilalabic/toolcall-tr-pipeline)**: turns English tool-calling and chat data into Turkish training data. In a 1,000-candidate run, 733 records passed the quality gates and are waiting for human review.
-- **[magibu-toolcall](https://github.com/bilalabic/magibu-toolcall)**: data-generation infrastructure built with the Magibu AI community, with 27 pull requests from 9 contributors. Currently paused after the first round of contributions.
+- **[magibu-toolcall](https://github.com/bilalabic/magibu-toolcall)**: data-generation infrastructure built with the Magibu AI community, with 24 merged pull requests from 9 contributors. Currently paused after the first round of contributions.
 
 <details>
 <summary>Research, experiments and datasets on Hugging Face</summary>
@@ -55,6 +57,10 @@ The goal is high-quality Turkish training data for models that call tools, with 
 
 ## 🚀 Other things I've built
 
+- **[Notebook Necromancer](https://github.com/bilalabic/notebook-necromancer)** · [demo](https://notebook-necromancer.vercel.app): monitors the code and data behind scientific papers, repairs broken notebooks in a Docker sandbox and reports only tested fixes. Built for Kiroween 2026, with a companion [Kiro Crew repo](https://github.com/bilalabic/necromancer-crew)
+- **[ci-craft](https://github.com/bilalabic/ci-craft)**: a skill for AI coding agents that sets up tests, stabilizes flaky runs and speeds up CI/CD pipelines
+- **[Ufuk](https://github.com/bilalabic/ufuk-indir)** · [download](https://bilalabic.github.io/ufuk-indir/): a free Android app that teaches English from the lock screen, with over 8,600 words and phrases from A1 to C1
+- **[tubitak-2209a-kit](https://github.com/UzimeStudio/tubitak-2209a-kit)**: a Claude Code and Codex toolkit for preparing TÜBİTAK 2209-A research applications and final reports
 - **[RESQ](https://github.com/bilalabic/afet-koordinasyon-agi)** · [demo](https://afet-koordinasyon-agi.vercel.app): a team project for disaster coordination with request scoring, geographic clustering and vehicle recommendations. I built the backend and mobile parts
 - **[firat-hackathon-community](https://github.com/bilalabic/firat-hackathon-community)** · [demo](https://firat-hackathon-community.vercel.app): a directory to discover, verify and publish hackathons
 - **[listur](https://github.com/bilalabic/listur)** · [demo](https://listur.bilalabic.com): Türkiye's tech event platform for hackathons, meetups and conferences
@@ -85,4 +91,4 @@ Kept public as a record of how I learned. Archived and not maintained.
 
 ---
 
-Want to build something together? Reach me at [bilalabic.com](https://bilalabic.com) or on [LinkedIn](https://www.linkedin.com/in/bilalabic).
+Want to build something together? Reach me through [ILYNT Labs](https://ilyntlabs.com) or on [LinkedIn](https://www.linkedin.com/in/bilalabic).
